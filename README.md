@@ -1,6 +1,6 @@
 # Hi, I'm Rifal 👋
 
-**Junior Software Developer** from Makkah, Saudi Arabia.
+**Junior Software Developer.**
 I build **Flutter** mobile apps with **ASP.NET Core** back-ends, and **AI agents & automations** with **n8n** and the **OpenAI API**.
 
 - 🎓 Bachelor's student in **Computer Science & AI** at Umm Al-Qura University (expected 2027)
