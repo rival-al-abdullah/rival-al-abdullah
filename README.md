@@ -29,7 +29,7 @@ I build **Flutter** mobile apps with **ASP.NET Core** back-ends, and **AI agents
 | Project | Description | Stack |
 |---|---|---|
 | [**Mini Market**](https://github.com/rival-al-abdullah/mini-market) | Market mobile app connected to its own ASP.NET Core REST API | Flutter · Dart · ASP.NET Core |
-| [**Revo College**](https://github.com/rival-al-abdullah/revo-college) | Student app to manage schedules, subjects and study info — built solo | Flutter · ASP.NET Core |
+| [**Revo College**](https://github.com/rival-al-abdullah/revo-college) | Role-based academic system for students, teachers and admins (Arabic & English), with unit and integration tests — built solo | Flutter · ASP.NET Core (.NET 9) |
 
 ### 🤖 AI Agents & Automation
 
